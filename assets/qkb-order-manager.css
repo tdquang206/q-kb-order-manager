@@ -1,0 +1,32 @@
+# assets/qkb-order-manager.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.wrap {
+    @apply p-6 bg-white rounded-lg shadow-md;
+}
+
+#qkb-order-results {
+    @apply mt-4;
+}
+
+#qkb-order-results table {
+    @apply w-full border-collapse;
+}
+
+#qkb-order-results th, #qkb-order-results td {
+    @apply border px-4 py-2 text-left;
+}
+
+#qkb-order-results th {
+    @apply bg-gray-200;
+}
+
+.button {
+    @apply inline-block px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600;
+}
+
+.button-primary {
+    @apply bg-green-500 hover:bg-green-600;
+}
