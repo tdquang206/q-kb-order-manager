@@ -1,30 +1,45 @@
 # Q KB Order Manager
 VibeCoding
 
-## Description
-Q KB Order Manager is a WordPress plugin that allows you to manage WooCommerce orders via AJAX. It provides a user-friendly interface to search, group, and edit/view orders directly from the WordPress admin dashboard.
+# Overview
+Q KB Order Manager is a lightweight WordPress plugin that enables WooCommerce order management via AJAX. It’s designed for offline server environments and tailored Point of Sale setups where standard WooCommerce functionality falls short.
 
-## Features
-- Search orders by phone, address, or name.
-- Group orders into completed and other categories.
-- View order details and edit orders directly from the results.
+# Working:
+- search customer by phone
+- create order => set to on-hold => manage in Woocommerce > Orders (set to on-hold)
 
-## Installation
-1. Download the plugin files.
-2. Upload the `q-kb-order-manager` folder to the `/wp-content/plugins/` directory of your WordPress installation.
-3. Activate the plugin through the 'Plugins' menu in WordPress.
 
-## Usage
-- After activation, navigate to the "Order Manager" in the WordPress admin menu.
-- Use the search form to find orders by entering a phone number, address, or name.
-- Results will be displayed in a table format, grouped by order status.
+Note: 
+- Add print order
+- Add setting page
+- Speed (slowwwwwwwwwwwwwww now)
 
-## Requirements
-- WordPress 5.0 or higher
-- WooCommerce 3.0 or higher
+# Use Case
+- Staff creates orders based on customer phone calls
+- Server operates without internet access
+- POS system lacks required features
 
-## Contributing
-Contributions are welcome! Please feel free to submit a pull request or open an issue for any bugs or feature requests.
+# Installation
+Download the plugin files
 
-## License
-This project is licensed under the MIT License. See the LICENSE file for more details.
+Upload the q-kb-order-manager folder to /wp-content/plugins/
+
+Activate the plugin via the WordPress admin panel under Plugins
+
+# How to Use
+Navigate to Order Manager in the WordPress admin menu
+
+Search orders by phone number, address, or customer name
+
+View results in a table grouped by order status
+
+# Requirements
+WordPress 5.0+
+
+WooCommerce 3.0+
+
+# Contributing
+We welcome contributions! Feel free to submit a pull request or open an issue for bugs, improvements, or feature requests.
+
+# License
+This project is licensed under the MIT License. See the LICENSE file for details.
