@@ -125,7 +125,7 @@ add_action('wp_ajax_qkb_create_order', function() {
     $country = sanitize_text_field($_POST['country']);
     $product_ids = $_POST['product_id'] ?? [];
     $qtys = $_POST['qty'] ?? [];
-    $order_total = round(floatval($_POST['order_total']),0);
+    $order_total = floatval($_POST['order_total']);
 
     // Prevent duplicate order: check last 30s
     $args = [
@@ -199,6 +199,7 @@ add_action('wp_ajax_qkb_create_order', function() {
     }
     $order->set_status('on-hold');
     $order->calculate_totals();
+    $order->set_total($order_total); // Override total to match input
     $order->save();
 
     wp_send_json_success(['order_id' => $order->get_id()]);

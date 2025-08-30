@@ -167,10 +167,20 @@ jQuery(document).ready(function($){
 
         e.preventDefault();
 
+        // 1. Read and normalize order_total
+        var orderTotalStr = $('#qkb-create-order-total').text().replace(/\./g, '').replace(/,/g, '');
+        var orderTotal = parseFloat(orderTotalStr) || 0;
+        
+        if(orderTotal <= 0){
+            alert('Order total must be greater than zero. Check qkb_create_order() on submit callback');
+            return;
+        }
+
+
         var data = $(this).serializeArray();
         data.push({name: 'action', value: 'qkb_create_order'});
         data.push({name: 'nonce', value: qkbOrderManager.nonce});
-        data.push({name: 'order_total', value: $('#qkb-create-order-total').text()});
+        data.push({name: 'order_total', value: orderTotal});
         console.log(data);
         $.post(qkbOrderManager.ajax_url, data, function(res){
             if(res.success){
